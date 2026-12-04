@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T05:05:21.719919+00:00",
+  "updated_at": "2026-12-04T05:58:55.342789+00:00",
   "source": "CTFtime public API",
   "events": [
     {
@@ -173,6 +173,16 @@
       ]
     },
     {
+      "title": "Root the Night: OffSec Dubai Chapter CTF 2026",
+      "start": "2026-12-18T14:00:00+00:00",
+      "finish": "2026-12-18T16:00:00+00:00",
+      "url": "https://ctftime.org/event/3523/",
+      "format": "Jeopardy",
+      "organizers": [
+        "OffSec UAE Chapter"
+      ]
+    },
+    {
       "title": "Securinets CTF Finals 2026",
       "start": "2026-12-19T08:00:00+00:00",
       "finish": "2026-12-20T19:00:00+00:00",
@@ -233,7 +243,7 @@
       ]
     },
     {
-      "title": "THE FINAL EXPLOIT CTF 2026—QUALIFIERS",
+      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
       "start": "2026-12-29T12:00:00+00:00",
       "finish": "2026-12-31T12:00:00+00:00",
       "url": "https://ctftime.org/event/3511/",
@@ -260,6 +270,16 @@
       "format": "Jeopardy",
       "organizers": [
         "UofTCTF"
+      ]
+    },
+    {
+      "title": "2027 Embedded Capture the Flag",
+      "start": "2027-01-20T17:00:00+00:00",
+      "finish": "2027-04-14T16:00:00+00:00",
+      "url": "https://ctftime.org/event/3527/",
+      "format": "Attack-Defense",
+      "organizers": [
+        "ectfmitre"
       ]
     },
     {
