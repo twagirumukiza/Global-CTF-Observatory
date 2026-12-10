@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-09T18:59:52.960290+00:00",
+  "updated_at": "2026-12-10T20:55:21.426270+00:00",
   "source": "CTFtime public API",
   "events": [
-    {
-      "title": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
-      "start": "2026-12-03T04:00:00+00:00",
-      "finish": "2026-12-06T04:00:00+00:00",
-      "url": "https://ctftime.org/event/3509/",
-      "format": "Hack quest",
-      "organizers": [
-        "LoveFromMimic"
-      ]
-    },
     {
       "title": "TUCTF 2026",
       "start": "2026-12-04T10:00:00+00:00",
