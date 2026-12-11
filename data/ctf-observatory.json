@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-10T20:55:21.426270+00:00",
+  "updated_at": "2026-12-11T21:59:37.900120+00:00",
   "source": "CTFtime public API",
   "events": [
-    {
-      "title": "TUCTF 2026",
-      "start": "2026-12-04T10:00:00+00:00",
-      "finish": "2026-12-06T18:00:00+00:00",
-      "url": "https://ctftime.org/event/3518/",
-      "format": "Jeopardy",
-      "organizers": [
-        "ascii overflow"
-      ]
-    },
-    {
-      "title": "x3CTF 2026",
-      "start": "2026-12-04T18:00:00+00:00",
-      "finish": "2026-12-06T18:00:00+00:00",
-      "url": "https://ctftime.org/event/3450/",
-      "format": "Jeopardy",
-      "organizers": [
-        "x3CTF"
-      ]
-    },
     {
       "title": "bi0sCTF 2026",
       "start": "2026-12-05T05:00:00+00:00",
