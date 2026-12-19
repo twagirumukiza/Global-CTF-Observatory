@@ -1,57 +1,7 @@
 {
-  "updated_at": "2026-12-18T11:22:19.586993+00:00",
+  "updated_at": "2026-12-19T10:48:29.474277+00:00",
   "source": "CTFtime public API",
   "events": [
-    {
-      "title": "niteCTF 2026",
-      "start": "2026-12-11T12:00:00+00:00",
-      "finish": "2026-12-13T12:00:00+00:00",
-      "url": "https://ctftime.org/event/3367/",
-      "format": "Jeopardy",
-      "organizers": [
-        "Cryptonite"
-      ]
-    },
-    {
-      "title": "Leo's 20th Birthday Bash",
-      "start": "2026-12-12T01:00:00+00:00",
-      "finish": "2026-12-13T01:00:00+00:00",
-      "url": "https://ctftime.org/event/3498/",
-      "format": "Hack quest",
-      "organizers": [
-        "SanguineChameleon"
-      ]
-    },
-    {
-      "title": "L3m0n CTF 2026 (Finals)",
-      "start": "2026-12-12T04:30:00+00:00",
-      "finish": "2026-12-13T04:30:00+00:00",
-      "url": "https://ctftime.org/event/3532/",
-      "format": "Jeopardy",
-      "organizers": [
-        "L3m0n CTF"
-      ]
-    },
-    {
-      "title": "OTERIA Cyber Cup #4",
-      "start": "2026-12-12T09:00:00+00:00",
-      "finish": "2026-12-12T17:00:00+00:00",
-      "url": "https://ctftime.org/event/3505/",
-      "format": "Jeopardy",
-      "organizers": [
-        "OteriHack"
-      ]
-    },
-    {
-      "title": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
-      "start": "2026-12-12T10:00:00+00:00",
-      "finish": "2026-12-13T10:00:00+00:00",
-      "url": "https://ctftime.org/event/3524/",
-      "format": "Jeopardy",
-      "organizers": [
-        "vianu_hack"
-      ]
-    },
     {
       "title": "BSides Algiers 2026",
       "start": "2026-12-17T19:00:00+00:00",
@@ -110,6 +60,16 @@
       "format": "Jeopardy",
       "organizers": [
         "GDG RVCE"
+      ]
+    },
+    {
+      "title": "Operacion Carbon 2026",
+      "start": "2026-12-25T08:00:00+00:00",
+      "finish": "2026-12-27T22:59:00+00:00",
+      "url": "https://ctftime.org/event/3540/",
+      "format": "Jeopardy",
+      "organizers": [
+        "elhackereticoAI"
       ]
     },
     {
@@ -300,6 +260,26 @@
       "format": "Jeopardy",
       "organizers": [
         "Undutmaning"
+      ]
+    },
+    {
+      "title": "OmniCTF 2027 Quals",
+      "start": "2027-07-02T15:00:00+00:00",
+      "finish": "2027-07-04T15:00:00+00:00",
+      "url": "https://ctftime.org/event/3534/",
+      "format": "Jeopardy",
+      "organizers": [
+        "OmniCTF"
+      ]
+    },
+    {
+      "title": "OmniCTF 2027 Finals",
+      "start": "2027-08-21T06:00:00+00:00",
+      "finish": "2027-08-21T15:00:00+00:00",
+      "url": "https://ctftime.org/event/3535/",
+      "format": "Jeopardy",
+      "organizers": [
+        "OmniCTF"
       ]
     }
   ],
