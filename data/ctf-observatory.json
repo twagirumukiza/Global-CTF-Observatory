@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:48:29.474277+00:00",
+  "updated_at": "2026-12-20T10:52:07.664837+00:00",
   "source": "CTFtime public API",
   "events": [
     {
@@ -83,6 +83,16 @@
       ]
     },
     {
+      "title": "BYPASS CTF 2026–27 Qualifiers",
+      "start": "2026-12-26T05:00:00+00:00",
+      "finish": "2026-12-27T17:00:00+00:00",
+      "url": "https://ctftime.org/event/3548/",
+      "format": "Jeopardy",
+      "organizers": [
+        "ISDF AIT"
+      ]
+    },
+    {
       "title": "ASIS CTF Finals 2026",
       "start": "2026-12-27T14:00:00+00:00",
       "finish": "2026-12-28T14:00:00+00:00",
@@ -100,6 +110,16 @@
       "format": "Jeopardy",
       "organizers": [
         "pothloe cft"
+      ]
+    },
+    {
+      "title": "AutoReply CTF 2026",
+      "start": "2026-12-28T09:00:00+00:00",
+      "finish": "2026-12-29T09:00:00+00:00",
+      "url": "https://ctftime.org/event/3547/",
+      "format": "Jeopardy",
+      "organizers": [
+        "Auto Reply"
       ]
     },
     {
@@ -143,6 +163,16 @@
       ]
     },
     {
+      "title": "New Year CTF 2027",
+      "start": "2027-01-09T09:00:00+00:00",
+      "finish": "2027-01-10T09:00:00+00:00",
+      "url": "https://ctftime.org/event/3549/",
+      "format": "Jeopardy",
+      "organizers": [
+        "Beavers0"
+      ]
+    },
+    {
       "title": "JordanSec CTF 2027",
       "start": "2027-01-15T12:00:00+00:00",
       "finish": "2027-01-16T12:00:00+00:00",
@@ -160,6 +190,16 @@
       "format": "Jeopardy",
       "organizers": [
         "Rare Byte Hub"
+      ]
+    },
+    {
+      "title": "Black Owl 2027 - Parcours initié",
+      "start": "2027-01-16T12:30:00+00:00",
+      "finish": "2027-01-16T16:30:00+00:00",
+      "url": "https://ctftime.org/event/3546/",
+      "format": "Jeopardy",
+      "organizers": [
+        "PolyBreach"
       ]
     },
     {
@@ -203,6 +243,16 @@
       ]
     },
     {
+      "title": "HackDay 2027 - Qualifications",
+      "start": "2027-01-29T19:00:00+00:00",
+      "finish": "2027-01-31T19:00:00+00:00",
+      "url": "https://ctftime.org/event/3538/",
+      "format": "Jeopardy",
+      "organizers": [
+        "HackDayCTF"
+      ]
+    },
+    {
       "title": "BITSCTF 2027",
       "start": "2027-02-05T06:30:00+00:00",
       "finish": "2027-02-07T06:30:00+00:00",
@@ -223,6 +273,16 @@
       ]
     },
     {
+      "title": "GCC CTF 2027",
+      "start": "2027-02-20T20:00:00+00:00",
+      "finish": "2027-02-21T06:00:00+00:00",
+      "url": "https://ctftime.org/event/3550/",
+      "format": "Jeopardy",
+      "organizers": [
+        "Galette Cidre CTF"
+      ]
+    },
+    {
       "title": "NullOrigin CTF Qualifier 2027: Space Edition ",
       "start": "2027-02-27T04:30:00+00:00",
       "finish": "2027-02-27T16:30:00+00:00",
@@ -240,6 +300,16 @@
       "format": "Jeopardy",
       "organizers": [
         "EHAX"
+      ]
+    },
+    {
+      "title": "HackDay 2027 - Finale",
+      "start": "2027-03-12T19:00:00+00:00",
+      "finish": "2027-03-13T19:00:00+00:00",
+      "url": "https://ctftime.org/event/3539/",
+      "format": "Jeopardy",
+      "organizers": [
+        "HackDayCTF"
       ]
     },
     {
