@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:52:07.664837+00:00",
+  "updated_at": "2026-12-21T13:01:39.411836+00:00",
   "source": "CTFtime public API",
   "events": [
     {
@@ -90,16 +90,6 @@
       "format": "Jeopardy",
       "organizers": [
         "ISDF AIT"
-      ]
-    },
-    {
-      "title": "ASIS CTF Finals 2026",
-      "start": "2026-12-27T14:00:00+00:00",
-      "finish": "2026-12-28T14:00:00+00:00",
-      "url": "https://ctftime.org/event/3062/",
-      "format": "Jeopardy",
-      "organizers": [
-        "ASIS"
       ]
     },
     {
