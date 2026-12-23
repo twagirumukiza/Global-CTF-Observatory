@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:43:55.307273+00:00",
+  "updated_at": "2026-12-23T12:21:32.671446+00:00",
   "source": "CTFtime public API",
   "events": [
     {
@@ -253,6 +253,16 @@
       ]
     },
     {
+      "title": "B3alth Cyber Warfare 2027",
+      "start": "2027-02-05T19:00:00+00:00",
+      "finish": "2027-02-06T07:00:00+00:00",
+      "url": "https://ctftime.org/event/3560/",
+      "format": "Attack-Defense",
+      "organizers": [
+        "B3alth S3ciety"
+      ]
+    },
+    {
       "title": "LA CTF 2027",
       "start": "2027-02-20T02:00:00+00:00",
       "finish": "2027-02-22T02:00:00+00:00",
@@ -270,6 +280,16 @@
       "format": "Jeopardy",
       "organizers": [
         "Galette Cidre CTF"
+      ]
+    },
+    {
+      "title": "FluffyOtterCTF",
+      "start": "2027-02-26T04:00:00+00:00",
+      "finish": "2027-02-28T16:00:00+00:00",
+      "url": "https://ctftime.org/event/3561/",
+      "format": "Jeopardy",
+      "organizers": [
+        "fluffyotters"
       ]
     },
     {
