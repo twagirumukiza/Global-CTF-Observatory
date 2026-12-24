@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:21:32.671446+00:00",
+  "updated_at": "2026-12-24T12:31:02.517565+00:00",
   "source": "CTFtime public API",
   "events": [
     {
@@ -130,16 +130,6 @@
       "format": "Jeopardy",
       "organizers": [
         "GaianSpace"
-      ]
-    },
-    {
-      "title": "BearcatCTF 2027",
-      "start": "2027-01-06T17:00:00+00:00",
-      "finish": "2027-01-07T17:00:00+00:00",
-      "url": "https://ctftime.org/event/3542/",
-      "format": "Jeopardy",
-      "organizers": [
-        "Cyber@UC"
       ]
     },
     {
