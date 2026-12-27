@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-26T11:43:14.671535+00:00",
+  "updated_at": "2026-12-27T11:49:59.086573+00:00",
   "source": "CTFtime public API",
   "events": [
-    {
-      "title": "BackdoorCTF 2026",
-      "start": "2026-12-19T12:00:00+00:00",
-      "finish": "2026-12-20T12:00:00+00:00",
-      "url": "https://ctftime.org/event/3472/",
-      "format": "Jeopardy",
-      "organizers": [
-        "InfoSecIITR"
-      ]
-    },
-    {
-      "title": "Sherlock'd CTF 2026 Qualifiers",
-      "start": "2026-12-20T04:30:00+00:00",
-      "finish": "2026-12-20T16:30:00+00:00",
-      "url": "https://ctftime.org/event/3543/",
-      "format": "Jeopardy",
-      "organizers": [
-        "GDG RVCE"
-      ]
-    },
     {
       "title": "Operacion Carbon 2026",
       "start": "2026-12-25T08:00:00+00:00",
