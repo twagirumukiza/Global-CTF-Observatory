@@ -1,27 +1,7 @@
 {
-  "updated_at": "2026-12-31T13:10:03.177381+00:00",
+  "updated_at": "2027-01-01T13:41:57.878924+00:00",
   "source": "CTFtime public API",
   "events": [
-    {
-      "title": "Operacion Carbon 2026",
-      "start": "2026-12-25T08:00:00+00:00",
-      "finish": "2026-12-27T22:59:00+00:00",
-      "url": "https://ctftime.org/event/3540/",
-      "format": "Jeopardy",
-      "organizers": [
-        "elhackereticoAI"
-      ]
-    },
-    {
-      "title": "RE:UN10N CTF - Expedition Version",
-      "start": "2026-12-25T13:00:00+00:00",
-      "finish": "2026-12-26T13:00:00+00:00",
-      "url": "https://ctftime.org/event/3554/",
-      "format": "Hack quest",
-      "organizers": [
-        "RE:UN10N"
-      ]
-    },
     {
       "title": "idktheCTF 2026 [$40,000 in prizes!]",
       "start": "2026-12-26T01:00:00+00:00",
